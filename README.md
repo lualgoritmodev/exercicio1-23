@@ -9,3 +9,7 @@ O código fica em `src/Exercicio23/`. Comece por `Main.kt` e use `CalculoArea.kt
 ## Como explorar localmente
 
 Abra o projeto no IntelliJ IDEA com Kotlin/JVM e execute a função `main` em `src/Exercicio23/Main.kt`. Escolha uma figura e informe as medidas pedidas.
+
+## Origem do projeto
+
+Este projeto foi desenvolvido originalmente na minha conta anterior, [`lualgoritmo`](https://github.com/lualgoritmo/Exercicio1_23). Trouxe o repositório para esta conta com o histórico de commits preservado.
